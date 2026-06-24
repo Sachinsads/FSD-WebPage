@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Outfit:wght@300;400;700&display=swap');
+
+:root {
+  --spidey-red: #d32f2f;
+  --spidey-dark-red: #b71c1c;
+  --spidey-blue: #1976d2;
+  --spidey-black: #121212;
+  --spidey-grey: #1e1e1e;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--spidey-black);
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(211, 47, 47, 0.15) 0%, transparent 60%),
+    url("https://www.transparenttextures.com/patterns/pinstripe-dark.png");
+  color: white;
+  font-family: 'Outfit', sans-serif;
+}
+
+h2 {
+  font-family: 'Bangers', cursive;
+  letter-spacing: 2px;
+  font-size: 3rem;
+  text-shadow: 2px 2px 0px var(--spidey-blue), 4px 4px 10px rgba(0,0,0,0.5);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+  width: 350px;
+  margin: 0 auto;
+  border-bottom: 5px solid var(--spidey-red);
+  animation: slideUp 0.8s ease-out;
+}
+
+input, select {
+  width: 100%;
+  background: rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--spidey-red);
+  box-shadow: 0 0 10px rgba(211,47,47,0.5);
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, var(--spidey-red), var(--spidey-dark-red));
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(183,28,28,0.4);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(183,28,28,0.6);
+  background: linear-gradient(135deg, var(--spidey-dark-red), #ff1744);
+}
+
+.link-text {
+  margin-top: 25px;
+  cursor: pointer;
+  color: rgba(255,255,255,0.7);
+  transition: color 0.3s ease;
+}
+
+.link-text:hover {
+  color: var(--spidey-red);
+  text-decoration: underline;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
